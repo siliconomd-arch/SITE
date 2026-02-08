@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Born In Trap - Raw streetwear for the hustle. Shop now.">
+  <title>Born In Trap</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #270404; color: #FFF; line-height: 1.6; }
+    h1, h2, h3 { font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+    a { color: #FFD700; text-decoration: none; }
+    a:hover { color: #FFF; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+    .btn { background: #FFD700; color: #000; padding: 10px 20px; border: none; cursor: pointer; text-transform: uppercase; display: inline-block; }
+    .btn:hover { background: #FFF; }
+    nav { background: #333; padding: 10px; position: fixed; width: 100%; top: 0; z-index: 100; }
+    nav ul { list-style: none; display: flex; justify-content: space-around; }
+    nav li { display: none; }
+    nav .hamburger { display: block; cursor: pointer; font-size: 1.5em; }
+    @media (min-width: 768px) { nav li { display: block; } nav .hamburger { display: none; } }
+    .hero { background: url('https://via.placeholder.com/1200x600/000/FFF?text=Born+In+Trap') no-repeat center/cover; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 60px; }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.5rem; margin-bottom: 30px; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+    .product-card { background: #333; padding: 20px; text-align: center; }
+    .product-card img { width: 100%; height: auto; }
+    .product-card h3 { margin: 10px 0; }
+    .section { display: none; padding-top: 80px; }
+    .section.active { display: block; }
+    form { max-width: 400px; margin: 0 auto; }
+    form input, form textarea { width: 100%; padding: 10px; margin: 10px 0; background: #333; color: #FFF; border: 1px solid #FFD700; }
+    form button { width: 100%; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="hamburger" onclick="toggleNav()">☰</div>
+    <ul id="nav-menu">
+      <li><a href="#home" onclick="showSection('home')">Home</a></li>
+      <li><a href="#shop" onclick="showSection('shop')">Shop</a></li>
+      <li><a href="#about" onclick="showSection('about')">About</a></li>
+      <li><a href="#contact" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="section active">
+    <div class="hero">
+      <div class="container">
+        <h1>B.I.T Collections</h1>
+        <p>Streetwear that speaks your story real and row.It is more than fashion,it's a movement.</p>
+        <a href="#shop" onclick="showSection('shop')" class="btn">Shop Collection</a>
+      </div>
+    </div>
+    <div class="container">
+      <h2>Featured Pieces</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x300/333/FFF?text=Hoodie" alt="SHIRT">
+          <h3>BIT ZIP SHIRT</h3>
+          <p>200 CEDIS</p>
+          <a href="https://wa.me/233538479751" class="btn">Order via WhatsApp</a>
+        </div>
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x300/333/FFF?text=" alt=BEANIE>
+          <h3>BIT BANDANA BEANIE</h3>
+          <p>100 CEDIS</p>
+          <a href="https://wa.me/233538479751" class="btn">Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" class="section">
+    <div class="container">
+      <h1>Collections</h1>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://via.placeholder.com/250x300/333/FFF?text=T-Shirt" alt="Shirt">
+          <h3>BIT ZIP SHIRT </h3>
+          <p>200 CEDIS</p>
+          <a href="https://wa.me/233538479751,%20I%20want%20to%20order%20the%20Urban%20Tee" class="btn">Order via WhatsApp</a>
+        </div>
+        <!-- Add more as needed -->
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h1>About Born In Trap</h1>
+      <p>Born from the streets, rooted in African hustle. We create unapologetic streetwear for those chasing dreams in the urban jungle.Born In Trap is more than a clothing brand — it’s a mindset.
+We come from environments where limits are real, opportunities are scarce, and the hustle starts early. Being “in the trap” isn’t just about a place; it’s about circumstances you didn’t choose. Born In Trap represents the people who turn pressure into purpose, struggle into style, and ambition into movement.
+
+Our designs are inspired by street culture, everyday grind, and the raw reality of chasing greatness from the bottom. Every piece reflects resilience, self-belief, and the courage to keep pushing when the odds say stop.
+
+This brand is for the dreamers, the workers, the risk-takers — the ones who respect the hustle and wear their story with pride.
+
+Born In Trap. Respect the Hustle.</p>
+      <p>Vision: Global appeal with raw confidence. Mission: Empower the hustle culture.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <a href="https://wa.me/233538479751" class="btn">Order via WhatsApp</a>
+      <a href="https://instagram.com/bornintrapbrand" target="_blank">Follow on Instagram</a>
+      <p>Email:siliconomd@gmai.com</p>
+      <form onsubmit="handleForm(event)">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit" class="btn">Send Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('nav-menu').classList.toggle('active');
+    }
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+    function handleForm(e) {
+      e.preventDefault();
+      alert('Inquiry sent! We\'ll get back to you via WhatsApp.');
+    }
+  </script>
+</body>
+</html>
